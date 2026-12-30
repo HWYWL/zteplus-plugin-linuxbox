@@ -1,6 +1,8 @@
 # ZTEPlus LinuxBox（`linuxbox`）
 
-> 面向 [ZTEPlus](https://github.com/MiohalationM/zteplus) 插件市场的 LinuxBox 一体化插件独立仓库（Topic `zteplus-plugin` / `zteplus-cat-tools`），可在 ZTEPlus 控制台「插件 → 社区插件市场」直接搜索、验签与一键安装更新。
+> **路由器上的运行环境一键安装与独立 Linux 子系统**：支持 Python / Node.js / Go / Java 等运行时与 Alpine / Ubuntu / Debian / Fedora 等发行版；同时内置概览监控、文件管理、Web 终端与定时任务。
+>
+> 面向 [ZTEPlus](https://github.com/MiohalationM/zteplus) 插件市场的独立发布仓库（Topic `zteplus-plugin` / `zteplus-cat-tools`），可在 ZTEPlus 控制台「插件 → 社区插件市场」直接搜索、验签与一键安装更新。
 
 - **一键安装**：ZTEPlus Web 控制台 → **插件 → 社区插件市场** → 搜索 `LinuxBox` / `linuxbox`，或直接粘贴本仓库链接 `https://github.com/HWYWL/zteplus-plugin-linuxbox` → 安装 Latest Release
 - **手动安装**：[GitHub Releases](https://github.com/HWYWL/zteplus-plugin-linuxbox/releases/latest) 下载 `linuxbox-arm64.rpkg` 与公钥 `linuxbox.pub`，在「插件 → 导入 .rpkg」本地导入
