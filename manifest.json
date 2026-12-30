@@ -1,0 +1,38 @@
+{
+  "format": 1,
+  "id": "linuxbox",
+  "name": "LinuxBox",
+  "version": "1.3.0",
+  "revision": 1,
+  "min_host_version": "2.1.0",
+  "description": "ZTEPlus 一体化路由器工具箱：概览监控、文件管理、Web 终端、定时任务、开发运行环境与独立 Linux 子系统，单进程低占用。",
+  "icon": "assets/icon.svg",
+  "author": "HWYWL",
+  "homepage": "https://github.com/HWYWL/zteplus-plugin-linuxbox",
+  "arch": "arm64",
+  "kind": "service",
+  "entry": "bin/linuxbox",
+  "entry_mode": "xz_runtime",
+  "restart": "on_failure",
+  "memory_mb": 128,
+  "cpu_affinity": "auto",
+  "requires": {
+    "min_ram_mb": 0,
+    "storage": "usb_preferred"
+  },
+  "web_ui": {
+    "auto_port": true,
+    "path": "/",
+    "mount": "menu",
+    "title": "LinuxBox"
+  },
+  "healthcheck": {
+    "http_path": "/api/health",
+    "interval_s": 30,
+    "timeout_s": 3,
+    "retries": 3
+  },
+  "mcp": {
+    "expose_status": true
+  }
+}

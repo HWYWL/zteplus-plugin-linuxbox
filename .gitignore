@@ -1,0 +1,18 @@
+# 构建与本地文件
+dist/
+.build/
+*.rpkg
+*.exe
+*.test
+
+# 签名私钥绝不入库（公钥 linuxbox.pub 已显式提交）
+*.key
+publisher.key
+rpkg-v1-seed*
+
+# 编辑器 / 系统文件
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
