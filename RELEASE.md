@@ -1,6 +1,6 @@
-# v1.3.0 发布说明
+# v1.3.1 发布说明
 
-LinuxBox 一体化插件首次发布至 ZTEPlus 社区插件市场（`id: linuxbox`，`revision: 2`）。
+LinuxBox 一体化插件首次发布至 ZTEPlus 社区插件市场（`id: linuxbox`，`revision: 3`）。
 
 ## 主要特性
 
@@ -22,7 +22,7 @@ LinuxBox 一体化插件首次发布至 ZTEPlus 社区插件市场（`id: linuxb
 ## 校验与签名
 
 - 包体：`linuxbox-arm64.rpkg` — **6,113,280 B**（5.83 MiB）
-- sha256：`159bf582fa711e1075834cd7009c8dadf6484189df190dcec315c097b29f3749`
+- sha256：`eb2910daa5669c069b9d068174bc0163283fa57324c1aced53696359d74d368a`
 - 公钥文件：`linuxbox.pub` — `rpkg-v1-public 457b0889dce23ceae12996a252a12e3891e554d592008e4988794e94ced82444`
 - `publisher`：`50adf41f02f41c00aaa013971cb99189eaf1594f23bb0cfca85c7fc0be1c5a77`
 - 签名：Ed25519（RPKG v1）；已通过 ZTEPlus 官方 `tools/verify_rpkg.py` 离线校验（`signature_status: verified`）。

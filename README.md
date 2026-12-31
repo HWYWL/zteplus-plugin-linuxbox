@@ -83,7 +83,7 @@
 
 - 公钥文件 `linuxbox.pub`：`rpkg-v1-public 457b0889dce23ceae12996a252a12e3891e554d592008e4988794e94ced82444`
 - `publisher`：`50adf41f02f41c00aaa013971cb99189eaf1594f23bb0cfca85c7fc0be1c5a77`
-- `linuxbox-arm64.rpkg` sha256：`159bf582fa711e1075834cd7009c8dadf6484189df190dcec315c097b29f3749`（与 Release 上的 `SHA256SUMS.txt` 一致）
+- `linuxbox-arm64.rpkg` sha256：`eb2910daa5669c069b9d068174bc0163283fa57324c1aced53696359d74d368a`（与 Release 上的 `SHA256SUMS.txt` 一致）
 
 使用 ZTEPlus 官方离线校验工具核验（不会解压或执行包内容）：
 
