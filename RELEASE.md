@@ -1,11 +1,11 @@
 # v1.3.0 发布说明
 
-LinuxBox 一体化插件首次发布至 ZTEPlus 社区插件市场（`id: linuxbox`，`revision: 1`）。
+LinuxBox 一体化插件首次发布至 ZTEPlus 社区插件市场（`id: linuxbox`，`revision: 2`）。
 
 ## 主要特性
 
 - **一个安装包，六个子模块**：概览、文件管理、终端、定时任务、运行环境、子系统，顶部导航一键切换；六个子模块运行在同一 Go 进程内（独立回环 HTTP 服务 + iframe），单包约 5.83 MiB，常驻 RSS 约 13–18 MB。
-- **概览**：CPU / 内存 / 温度 / 网口 / 运行时长、CPU/内存/吞吐趋势、系统与存储挂载、进程 Top、插件与宿主状态；支持 U 盘 ext4 格式化与重启后 ext4 自动挂载巡检。
+- **概览**：CPU / 内存 / 温度 / 网口 / 运行时长、CPU/内存/吞吐趋势、系统与存储挂载、进程 Top、插件与宿主状态；支持 U 盘 ext4 格式化与重启后 ext4 自动挂载巡检；温度支持 `thermal` / `hwmon` 与中兴原厂 `/proc/tempsensor` 回退（星云 MAX 实测 58–59 °C）。
 - **文件管理 / 终端 / 定时任务**：目录浏览、上传下载、搜索、权限修改；WebSocket 交互终端（多标签、字号、快捷按键、自动加载运行环境 PATH）；`@every` / cron 定时任务与执行日志。
 - **运行环境**：一键安装 Python、Node.js、Go、Rust、Zig、Java、Deno、Bun、LuaJIT、PHP、BusyBox 等运行时到数据盘，卡片网格 + 详情面板、版本切换、镜像源与只读根目录适配。
 - **子系统**：Alpine、Ubuntu、Debian、Fedora、Rocky Linux、openEuler、Anolis OS 等发行版一键安装到数据盘，独立 netns + veth + DHCP、SSH、cgroup 资源限制、主机名、备份恢复、开机自启。

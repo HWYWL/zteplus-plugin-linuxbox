@@ -55,6 +55,7 @@
 | 原厂把 UID 0 账户改名（如 `Z500_w9bZ`） | 子系统 root 密码留空时按 `/etc/passwd` 中 UID 0 账户读取 `/etc/shadow` 哈希并同步，不再依赖 `root` 用户名 |
 | U 盘 exFAT 重启后原厂不挂载 ext4 | 主进程后台巡检未挂载的 ext4 USB 分区，自动挂到 `/mnt/usbN_P`；拔出时清理残留挂载 |
 | 原厂网络接口为 `exfat` / `noexec` | 运行环境安装前预检目标盘可执行性并提示；概览页支持把 `/mnt` 下 USB 分区格式化为 ext4 |
+| 原厂未注册 `thermal` / `hwmon` 温度传感器 | 概览温度自动回退读取 `/proc/tempsensor` 的 `temper value`（传感器名 `SoC`，source=`proc`；星云 MAX 实测 58–59 °C） |
 
 ## 系统要求与兼容性
 
